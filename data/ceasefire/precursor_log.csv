@@ -482,6 +482,7 @@ reported_utc,kind,source,title
 2026-11-27T12:47Z,force_posture,maritime-gnews,US military says it disabled another ship that tried to breach naval blockade on Iranian ports - WAVY.com
 2026-11-27T14:18Z,force_posture,chokepoint-gnews,Iran Claims Mines Hit Tankers Under US Escort In Strait Of Hormuz - times of islamabad
 2026-11-27T14:28Z,mediator,chokepoint-gnews,Tanker hits mine near Strait of Hormuz - Oman Observer
+2026-11-27T15:00Z,mediator,ofac-sanctions-gnews,"Turkey extends Iran gas deal to 2032, shrugging off Washington - Il Politico Web"
 2026-11-27T15:10Z,mediator,chokepoint-gnews,"IRGC says tanker hit mine, exploded in Strait of Hormuz - Pakistan Today"
 2026-11-27T16:02Z,force_posture,maritime-gnews,Iran warns US blockade could trigger military action in air and at sea: IRGC commander - Business Upturn
 2026-11-27T16:35Z,force_posture,maritime-gnews,Attack warning from Iran against the US naval blockade: Let the enemy await our action - Haberler.com
@@ -657,5 +658,39 @@ reported_utc,kind,source,title
 2026-11-30T09:43Z,force_posture,aljazeera,Pakistan sends troops to Saudi Arabia to help defend against Houthis
 2026-11-30T09:43Z,mediator,aljazeera,Pakistan sends troops to Saudi Arabia to help defend against Houthis
 2026-11-30T11:07Z,mediator,aljazeera,Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis
+2026-11-30T11:59Z,mediator,chokepoint-gnews,"Hormuz Strait Will be Open but With Transit fees, Iran Envoy to Moscow Quoted - EnergyNow.com"
 2026-11-30T12:11Z,mediator,chokepoint-gnews,"Tanker, tug struck by unidentified projectiles in Strait of Hormuz - Oman Observer"
 2026-11-30T12:40Z,force_posture,chokepoint-gnews,U.S. Destroys Iranian Drone Boat Over Strait of Hormuz: How the Blockade Got Here - Around Prague
+2026-11-30T13:17Z,mediator,chokepoint-gnews,United Kingdom confirms impacts against two ships in the Strait of Hormuz off Oman and the Emirates - Demócrata
+2026-11-30T13:26Z,mediator,chokepoint-gnews,US destroys Iranian drone boat allegedly laying mines in Str - Pakistan Today
+2026-11-30T14:15Z,force_posture,maritime-gnews,"Iran Says Troops Positioned on Strategic Islands, Along Coast: ‘We Are Awaiting the Order’ - SRN News"
+2026-11-30T15:15Z,force_posture,trump-truth,A ‘Silent War’ Grips Iran as Its Economy Strains Under U.S. Blockade:
+2026-11-30T15:54Z,force_posture,maritime-gnews,"Iran on the brink: ""We are awaiting the order"" amid U.S. blockade tension - Dagens.com"
+2026-11-30T16:04Z,force_posture,breaking-defense,Pakistan to send troops to Saudi Arabia as Riyadh fends of Houthi attacks
+2026-11-30T16:04Z,mediator,breaking-defense,Pakistan to send troops to Saudi Arabia as Riyadh fends of Houthi attacks
+2026-11-30T17:54Z,force_posture,chokepoint-gnews,CENTCOM forces destroy Iranian naval drone attempting to deploy mines in the Strait of Hormuz - CiberCuba
+2026-11-30T18:44Z,force_posture,maritime-gnews,"US claims strikes on blockade-running bulker, IRGC sea drone laying mines in Hormuz - www.rivieramm.com"
+2026-11-30T21:00Z,mediator,crude-gnews,Houthis Submit New Peace Proposal to Saudi Arabia Through Oman - Crude Oil Prices Today | OilPrice.com
+2026-11-30T21:00Z,mediator,oilprice,Houthis Submit New Peace Proposal to Saudi Arabia Through Oman
+2026-12-01T00:45Z,force_posture,chokepoint-gnews,"IRGC Claims US Bases Across Middle East Rendered Unusable, Says Troops Moved Farther Away - The Times of India"
+2026-12-01T04:29Z,mediator,crude-gnews,Oil Prices Rise as Strait of Hormuz Attacks Raise Global Supply Fears - Bloom Pakistan
+2026-12-01T05:13Z,force_posture,isw-gnews,"Calls to break US blockade reflect Iran’s deteriorating position, ISW says - Iran International"
+2026-12-01T06:26Z,mediator,isw-gnews,Saudi Arabia vs Houthis: 5 sticking points in the new Yemen peace proposal - Firstpost
+2026-12-01T06:29Z,force_posture,isw-gnews,"Blockade ‘untenable for Iran’, US think tank says - Roya News"
+2026-12-01T06:44Z,mediator,aljazeera,An Iran-US deal is still possible
+2026-12-01T07:24Z,force_posture,isw-gnews,Iran Seeks to Turn Blockade Costs on US - Wisevoter
+2026-12-01T07:25Z,mediator,chokepoint-gnews,IRGC says two oil tankers exploded off Omani coast - Breakingthenews.net
+2026-12-01T07:36Z,mediator,chokepoint-gnews,IRGC Navy says two tankers hit naval mines off the coast of Oman's Musandam - Middle East Eye
+2026-12-01T08:24Z,force_posture,isw-gnews,"""Netanyahu would strike Iran within the week,"" blocked by Trump and Eisenkot - Iran: We are breaking the blockade, ""Ovda killer"" a shock - Bankingnews"
+2026-12-01T08:34Z,force_posture,isw-gnews,Iran’s economic crisis deepens as officials push to break US naval blockade by force - Arab Times Kuwait News
+2026-12-01T09:00Z,mediator,maritime-gnews,Iran Claims Two Tankers Exploded After Hitting Naval Mines Near Oman Under US Military Air Cover - The Times of India
+2026-12-01T09:06Z,mediator,maritime-gnews,Iran claims that two tankers burned after hitting mines near Oman while trying to cross the Strait of Hormuz - Demócrata
+2026-12-01T09:38Z,mediator,chokepoint-gnews,Hormuz mines: Iran says 2 tankers exploded off Oman - DNE Africa
+2026-12-01T10:42Z,mediator,chokepoint-gnews,Middle East latest: Iran's IRGC says two oil tankers hit naval mines off Oman - The National
+2026-12-01T11:23Z,force_posture,chokepoint-gnews,Iran says military plans to counter US naval blockade will be implemented soon - Business Upturn
+2026-12-01T11:50Z,mediator,chokepoint-gnews,Iran Reports Third Tanker Mine Strike Near Oman - cwibc.co.id
+2026-12-01T11:50Z,mediator,maritime-gnews,Iran Reports Third Tanker Mine Strike Near Oman - Limapagi
+2026-12-01T11:51Z,mediator,chokepoint-gnews,Iran Reports Third Tanker Mine Explosion Near Oman - SuaraGarut.ID
+2026-12-01T11:51Z,mediator,maritime-gnews,Iran Reports Third Tanker Mine Strike Near Oman - Peradaban.id
+2026-12-01T11:59Z,force_posture,chokepoint-gnews,Three oil tankers sink in Hormuz as Iran's IRGC says it will counter US blockade - The Jerusalem Post
+2026-12-01T12:00Z,force_posture,reuters-via-gnews,"Iran will soon carry out plans to counter US blockade, Guards' navy official says - Reuters"
