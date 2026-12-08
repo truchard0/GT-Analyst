@@ -855,6 +855,7 @@ reported_utc,kind,source,title
 2026-12-06T06:30Z,force_posture,maritime-gnews,Iranian hackers breach US prison systems as tanker breaks Hormuz naval blockade - bankingnews.gr
 2026-12-06T06:39Z,force_posture,chokepoint-gnews,US destroyer transits Arabian Sea as Iran threatens American warships - Türkiye Today
 2026-12-06T06:47Z,mediator,chokepoint-gnews,Iran Claims Explosions and Fires on Five Oil Tankers in Strait of Hormuz - Pakistan Matters
+2026-12-06T08:00Z,force_posture,ofac-sanctions-gnews,Watch: CENTCOM Disables Iranian Ship Attempting to Breach American Naval Blockade - WCBM
 2026-12-06T10:15Z,mediator,chokepoint-gnews,Saudi Arabia seeks deal between Iran and US - Operativ Media
 2026-12-06T12:19Z,mediator,aljazeera,Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?
 2026-12-06T12:22Z,mediator,chokepoint-gnews,Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships? - Al Jazeera
@@ -931,6 +932,7 @@ reported_utc,kind,source,title
 2026-12-07T07:00Z,force_posture,chokepoint-gnews,"US disables tanker Fogas trying to run the Iran blockade, CENTCOM says - MLQ.ai"
 2026-12-07T07:22Z,force_posture,chokepoint-gnews,US disabled tanker in Gulf of Oman after crew tried to ‘violate’ naval blockade: CENTCOM - Muslim Network TV
 2026-12-07T07:37Z,force_posture,maritime-gnews,US forces thwart oil tanker’s attempt to breach naval blockade on Iran - JNS
+2026-12-07T09:37Z,mediator,maritime-gnews,"Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks - Yahoo"
 2026-12-07T09:38Z,mediator,maritime-gnews,"Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks - NewsBreak: Local News & Alerts"
 2026-12-07T09:48Z,force_posture,chokepoint-gnews,US military attacks oil tanker in Oman Bay on allegations of breaking Iran's blockade - Laodong.vn
 2026-12-07T09:48Z,mediator,chokepoint-gnews,US military attacks oil tanker in Oman Bay on allegations of breaking Iran's blockade - Laodong.vn
@@ -946,5 +948,84 @@ reported_utc,kind,source,title
 2026-12-07T10:59Z,force_posture,chokepoint-gnews,US Disables Tanker Attempting to Breach Iran Blockade - bsinews.id
 2026-12-07T11:00Z,force_posture,maritime-gnews,US Aircraft Disables Tanker Attempting to Evade Iran Blockade - SuaraGarut.ID
 2026-12-07T11:02Z,force_posture,chokepoint-gnews,US Aircraft Disables Tanker Attempting to Breach Iran Blockade - Demokratis.co.id
+2026-12-07T11:13Z,force_posture,chokepoint-gnews,"US military hits tanker trying to evade its blockade of Iranian ports, and other Mideast news - Norwalk Hour"
+2026-12-07T11:20Z,force_posture,chokepoint-gnews,US forces disable Angola-flagged tanker in Gulf of Oman over Iran blockade - News of Bahrain
 2026-12-07T11:42Z,force_posture,chokepoint-gnews,US Disables Angola-Flagged Tanker Trying To Break Iran Naval Blockade In Gulf Of Oman - Marine Insight
+2026-12-07T11:48Z,mediator,chokepoint-gnews,Qatar Loses Billions As Strait Of Hormuz Disruption Delays North Field LNG Expansion - Marine Insight
 2026-12-07T12:57Z,force_posture,maritime-gnews,Iran-Linked Gas Tankers Struck as US Steps Up Blockade Pressure - Bloomberg
+2026-12-07T13:21Z,force_posture,maritime-gnews,US strikes Iranian LPG tankers as naval blockade tightens in Gulf - scanx.trade
+2026-12-07T13:30Z,force_posture,crude-gnews,U.S. Strikes Tanker Trying to Breach Blockade Against Iran - Crude Oil Prices Today | OilPrice.com
+2026-12-07T13:30Z,force_posture,oilprice,U.S. Strikes Tanker Trying to Breach Blockade Against Iran
+2026-12-07T14:45Z,force_posture,maritime-gnews,US Forces Disable Iran-Linked LPG Tanker in Gulf of Oman Blockade - Dosya Haber
+2026-12-07T15:15Z,force_posture,ofac-sanctions-gnews,Watch: CENTCOM Disables Iranian Ship Attempting to Breach American Naval Blockade - Townhall
+2026-12-07T15:25Z,mediator,maritime-gnews,Iran nuclear chief says supreme leader has not allowed nuclear talks - Business Recorder
+2026-12-07T15:33Z,force_posture,chokepoint-gnews,🎥Iran war: US disables another tanker trying to breach blockade - JC Post
+2026-12-07T15:34Z,force_posture,maritime-gnews,The US Just Crossed a Red Line No One Ever Thought It Would: It Says It Has Disabled 7 Commercial Tankers That Defied Its Iran Blockade - National Security Journal
+2026-12-07T15:55Z,force_posture,chokepoint-gnews,US Forces Disable LPG Tanker in Gulf of Oman Over Iran Blockade Violation - Ship & Bunker
+2026-12-07T16:21Z,mediator,chokepoint-gnews,Iran's Ayatollah Mojtaba Khamenei gives no permission for nuclear talks - The Jerusalem Post
+2026-12-07T16:24Z,force_posture,chokepoint-gnews,Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz - gCaptain
+2026-12-07T16:24Z,force_posture,gcaptain,Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz
+2026-12-07T17:02Z,force_posture,chokepoint-gnews,U.S. disables tanker trying to run Iran blockade as Hormuz talks stall - PrimeXBT
+2026-12-07T17:02Z,mediator,chokepoint-gnews,U.S. disables tanker trying to run Iran blockade as Hormuz talks stall - PrimeXBT
+2026-12-07T17:29Z,force_posture,chokepoint-gnews,Iran War Day 283: CENTCOM Says It Struck Blockade-Violating Tanker - The American Conservative
+2026-12-07T18:02Z,force_posture,crude-gnews,Gold Futures Face Selling Pressure as Iran Weighs Military Action Against US Blockade - PrimeXBT
+2026-12-07T18:59Z,force_posture,chokepoint-gnews,IRGC: Three tankers escorted by US military aircraft hit mines in Strait of Hormuz - Apa.az
+2026-12-07T20:58Z,mediator,chokepoint-gnews,LNG tanker catches fire after projectile strike in Strait of Hormuz off Oman - Anadolu Ajansı
+2026-12-07T21:17Z,force_posture,chokepoint-gnews,LNG carrier crew battles fire after strike in Strait of Hormuz - TradeWinds News
+2026-12-07T23:59Z,deadline,maritime-gnews,"US and Israel have two-year window on Iran, ex-Israeli security adviser says - Iran International"
+2026-12-08T00:00Z,mediator,aljazeera,Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh
+2026-12-08T00:16Z,force_posture,chokepoint-gnews,LNG carrier burning as barrage of vessel attacks around Strait of Hormuz cause at least one death - www.rivieramm.com
+2026-12-08T00:37Z,mediator,chokepoint-gnews,Iran refuses nuclear talks with US - The Express Tribune
+2026-12-08T02:29Z,force_posture,maritime-gnews,LNG Carrier Burns in Strait of Hormuz - The Maritime Executive
+2026-12-08T02:40Z,mediator,chokepoint-gnews,Qatari LNG Tanker Caught Fire in Strait of Hormuz After Attack - Bloomberg.com
+2026-12-08T03:30Z,force_posture,maritime-gnews,US disables Angola-flagged tanker in Gulf of Oman over Iran blockade - India Shipping News
+2026-12-08T03:30Z,mediator,maritime-gnews,Ship Explodes Off Oman After Hitting Iranian Mines; Vessel's Fate Remains Unknown - The Times of India
+2026-12-08T04:15Z,mediator,chokepoint-gnews,Qatari LNG tanker catches fire after being struck in Strait of Hormuz | World News - Hindustan Times
+2026-12-08T04:48Z,force_posture,cnbc-top,"Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll"
+2026-12-08T04:55Z,mediator,chokepoint-gnews,"LNG tanker hit by projectile, catches fire near Oman in Hormuz Strait, UKMTO says - The Express Tribune"
+2026-12-08T06:12Z,mediator,chokepoint-gnews,"Indian sailors mostly “attacked” by Iran in Strait of Hormuz, claims US envoy to UN - Connected to India"
+2026-12-08T06:31Z,force_posture,cnbc-top,U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began
+2026-12-08T07:00Z,mediator,chokepoint-gnews,Qatari LNG tanker caught fire in Strait of Hormuz after attack - Moneyweb
+2026-12-08T07:27Z,force_posture,splash247,LNG carrier ablaze in Hormuz
+2026-12-08T07:30Z,force_posture,maritime-gnews,LNG carrier ablaze in Hormuz - Splash247
+2026-12-08T07:52Z,mediator,chokepoint-gnews,Middle East latest: Qatar condemns Iranian attack on LNG tanker 'Umm Slal' - The National
+2026-12-08T07:52Z,mediator,maritime-gnews,"Qatar condemns Iranian attack on LNG tanker, warns of ‘dangerous escalation’ - Al Arabiya English"
+2026-12-08T08:01Z,mediator,chokepoint-gnews,Qatar condemns Iranian attack on its LNG tanker in Gulf - Arab News
+2026-12-08T08:01Z,mediator,maritime-gnews,Qatar condemns Iranian attack on LNG tanker as ‘Dangerous Escalation’ - Arab News PK
+2026-12-08T08:01Z,mediator,maritime-gnews,Qatar condemns Iranian attack on Qatari LNG tanker - Arab News
+2026-12-08T08:17Z,mediator,maritime-gnews,Qatar accuses Iran of striking LNG tanker in 'dangerous escalation' - Türkiye Today
+2026-12-08T08:19Z,mediator,maritime-gnews,Qatar decries Iranian attack on LNG tanker - Breakingthenews.net
+2026-12-08T08:23Z,mediator,chokepoint-gnews,LNG Tanker Catches Fire After Projectile Strike Near Oman in Strait of Hormuz - https://newsalert.com.pk/
+2026-12-08T08:44Z,mediator,chokepoint-gnews,Oil extends decline as surplus concern outweighs Hormuz shipping risk - Profit by Pakistan Today
+2026-12-08T08:45Z,mediator,chokepoint-gnews,Qatar says Iran targeted LNG tanker in 'dangerous escalation' - Region - World - Ahram Online
+2026-12-08T08:48Z,mediator,maritime-gnews,Qatar condemns Iran attack on LNG tanker - Egyptian Gazette
+2026-12-08T09:00Z,force_posture,maritime-gnews,Iran-linked gas tankers hit as US steps up blockade pressure - Moneyweb
+2026-12-08T09:12Z,mediator,maritime-gnews,Qatar Says Iran Targeted LNG Tanker in ‘Dangerous Escalation’ - ASHARQ AL-AWSAT English
+2026-12-08T09:12Z,mediator,maritime-gnews,Qatar Says Iran Targeted LNG Tanker in ‘Dangerous Escalation’ - Howl.Link
+2026-12-08T09:15Z,mediator,chokepoint-gnews,Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz - Crude Oil Prices Today | OilPrice.com
+2026-12-08T09:15Z,mediator,oilprice,Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz
+2026-12-08T09:21Z,mediator,maritime-gnews,IRGC reports oil tanker explosion off Oman - Roya News
+2026-12-08T09:25Z,force_posture,ukmto-gnews,LNG Carrier Attacked with Missile or Drone in the Strait of Hormuz - Data Portuaria
+2026-12-08T09:28Z,mediator,maritime-gnews,Qatar condemns alleged Iranian attack on LNG tanker - Daily Times
+2026-12-08T09:35Z,force_posture,chokepoint-gnews,LNG Carrier Catches Fire After Being Struck by Projectile in the Strait of Hormuz - Data Portuaria
+2026-12-08T09:44Z,mediator,chokepoint-gnews,Qatar says Iran targeted LNG tanker in 'dangerous escalation' - Gulf Today
+2026-12-08T09:45Z,mediator,maritime-gnews,Qatar condemns Iranian attack on its tanker as 'hostile act' - A News
+2026-12-08T09:45Z,mediator,maritime-gnews,Qatar slams Iran attack on LNG tanker as 'dangerous escalation' | Daily Sabah - Daily Sabah
+2026-12-08T10:03Z,mediator,chokepoint-gnews,Qatar Accuses Iran of Targeting LNG Tanker in ‘Dangerous Escalation’ - Kurdistan24
+2026-12-08T10:08Z,mediator,maritime-gnews,Qatar condemns Iranian attack on its tanker as 'hostile act' - Anadolu Ajansı
+2026-12-08T10:14Z,mediator,maritime-gnews,Qatar condemns Iranian attack on LNG tanker as ‘hostile act’ - Operativ Məlumat Mərkəzi
+2026-12-08T10:25Z,mediator,maritime-gnews,Qatar Condemns Irans Targeting of Qatari Gas Tanker and Retains the Right to Respond - Sada News Agency - وكالة صدى نيوز
+2026-12-08T10:41Z,mediator,chokepoint-gnews,qatari lng tanker ablaze after attack in strait of hormuz - NewzTodays
+2026-12-08T10:47Z,mediator,maritime-gnews,Qatar accuses Iran of hitting LNG tanker in Gulf - www.thenationalnews.com
+2026-12-08T10:49Z,mediator,maritime-gnews,Qatar calls Iran’s attack on Umm Salal tanker a hostile act — Anadolu - UA.NEWS
+2026-12-08T11:18Z,mediator,maritime-gnews,Qatar LNG tanker attack draws a warning from Doha to Tehran - Minute Mirror
+2026-12-08T11:37Z,mediator,maritime-gnews,"IRGC Reports Explosion, Fire on Tanker in Waters off Oman - Tasnim"
+2026-12-08T11:43Z,mediator,chokepoint-gnews,Iran Demands US Concessions to Resume Hormuz Negotiations - BeritaJejaring.co.id
+2026-12-08T11:50Z,mediator,maritime-gnews,"Qatar Condemns Iranian Strike on LNG Tanker, Warns of Possible Response - Caspian Post"
+2026-12-08T12:13Z,mediator,chokepoint-gnews,IRGC reports tanker explosion near Oman's coast - AzerNews
+2026-12-08T12:16Z,force_posture,aljazeera,Qatar strongly condemns Iran’s attacks on gas carrier ‘Umm Slal’
+2026-12-08T12:16Z,mediator,aljazeera,Qatar strongly condemns Iran’s attacks on gas carrier ‘Umm Slal’
+2026-12-08T12:22Z,force_posture,maritime-gnews,Qatar strongly condemns Iran’s attacks on gas carrier ‘Umm Slal’ - Al Jazeera
+2026-12-08T12:22Z,mediator,maritime-gnews,Qatar strongly condemns Iran’s attacks on gas carrier ‘Umm Slal’ - Al Jazeera
+2026-12-08T12:23Z,force_posture,chokepoint-gnews,"Qatar accuses Iran of attacking its LNG carrier near Hormuz, reserves right to respond - The Insight International"
+2026-12-08T12:23Z,mediator,chokepoint-gnews,"Qatar accuses Iran of attacking its LNG carrier near Hormuz, reserves right to respond - The Insight International"
