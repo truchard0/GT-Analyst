@@ -1,0 +1,60 @@
+{
+ "world": {
+  "analyst_beats_base": null,
+  "days": 1,
+  "groups": {
+   "all": {
+    "analyst": null,
+    "base": {
+     "brier": 0.20652869000000001,
+     "n": 2
+    },
+    "coin": {
+     "brier": 0.25,
+     "n": 2
+    },
+    "n": 2,
+    "pattern": {
+     "brier": 0.15424085000000004,
+     "n": 2
+    },
+    "yes": 0.5
+   },
+   "hz10 / 7d": {
+    "analyst": null,
+    "base": {
+     "brier": 0.027788889999999997,
+     "n": 1
+    },
+    "coin": {
+     "brier": 0.25,
+     "n": 1
+    },
+    "n": 1,
+    "pattern": {
+     "brier": 0.004108810000000001,
+     "n": 1
+    },
+    "yes": 0.0
+   },
+   "hzup / 7d": {
+    "analyst": null,
+    "base": {
+     "brier": 0.38526849,
+     "n": 1
+    },
+    "coin": {
+     "brier": 0.25,
+     "n": 1
+    },
+    "n": 1,
+    "pattern": {
+     "brier": 0.30437289000000006,
+     "n": 1
+    },
+    "yes": 1.0
+   }
+  },
+  "n": 2
+ }
+}
