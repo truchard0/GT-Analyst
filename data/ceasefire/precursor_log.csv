@@ -1362,6 +1362,7 @@ reported_utc,kind,source,title
 2026-12-19T07:21Z,mediator,chokepoint-gnews,200 Attacks in Hormuz.. Trump Talks About Ending the Mission in Iran - وكالة صدى نيوز
 2026-12-19T07:26Z,mediator,ofac-sanctions-gnews,"US sanctions Indian, Turkish and Pakistani firms over Iran petroleum trade - MLQ.ai"
 2026-12-19T07:44Z,force_posture,chokepoint-gnews,"Continued US naval blockade will trigger Iran’s ‘offensive operations’, commander warns - نورنیوز"
+2026-12-19T07:45Z,deadline,ofac-sanctions-gnews,U.S. Iran Oil Sanctions Add Firms and Set a Wind-Down Deadline - CEOWORLD magazine
 2026-12-19T09:42Z,mediator,chokepoint-gnews,"Ships in Hormuz hit by strikes, not mines - Oman Observer"
 2026-12-19T10:02Z,force_posture,crude-gnews,"With little progress made against U.S. blockade, Iran escalates attacks - The Washington Post"
 2026-12-19T10:50Z,force_posture,chokepoint-gnews,'Will Deliver Crushing Blows': Iran Threatens US Over Naval Blockade In Hormuz - The Times of India
@@ -1531,15 +1532,33 @@ reported_utc,kind,source,title
 2026-12-24T06:34Z,flight_ban,chokepoint-gnews,"Iran Announces Down of US Recon Drone Near Jask, Warns Against Airspace Violations - Daily Beirut"
 2026-12-24T08:06Z,mediator,maritime-gnews,Iran says 4 more oil tankers caught fire after striking sea mines near Strait of Hormuz - The Nation (Pakistan )
 2026-12-24T09:34Z,mediator,maritime-gnews,UAE condemns hostile Iranian attack targeting Qatar Gas Transport Company's LNG tanker - Big News Network.com
+2026-12-24T09:34Z,mediator,maritime-gnews,UAE condemns hostile Iranian attack targeting Qatar Gas Transport Company’s LNG tanker - www.wam.ae
 2026-12-24T09:42Z,mediator,chokepoint-gnews,"Two more tankers hit off Oman, while Saudis tackle Houthi missile | Daily Sabah - Daily Sabah"
 2026-12-24T09:43Z,force_posture,maritime-gnews,Qatar Accuses Iran of Hostile Act After Third LNG Carrier Hit This Month - The Defense Post
 2026-12-24T09:43Z,mediator,maritime-gnews,Qatar Accuses Iran of Hostile Act After Third LNG Carrier Hit This Month - The Defense Post
+2026-12-24T09:47Z,mediator,maritime-gnews,"Projectile hits tanker off Oman, causing multiple casualties, UKMTO says - Iran International"
 2026-12-24T09:54Z,mediator,maritime-gnews,UAE condemns Iranian attack on Qatari LNG tanker in Arabian Gulf - Gulf News
 2026-12-24T10:15Z,mediator,ukmto-gnews,UKMTO reports more attacks as Iran targets STS near Oman - Quantum Commodity Intelligence
 2026-12-24T10:47Z,mediator,maritime-gnews,UAE condemns 'hostile' Iranian attack on Qatari LNG tanker - Breakingthenews.net
+2026-12-24T10:52Z,mediator,maritime-gnews,UAE condemns hostile Iranian attack targeting Qatar Gas Transport Company’s LNG tanker - Gulf Today
 2026-12-24T11:05Z,mediator,maritime-gnews,The UAE condemns the aggressive Iranian attack that targeted a natural gas tanker belonging to Qatar Gas Transport Company - صوت الإمارات
 2026-12-24T11:41Z,mediator,maritime-gnews,UAE condemns hostile Iranian attack on Qatari LNG tanker - Dubai Eye 103.8
 2026-12-24T12:05Z,mediator,maritime-gnews,"Kuwait, Bahrain, Arab League condemn Iranian attack on Qatari LNG tanker - سانا"
 2026-12-24T12:10Z,mediator,chokepoint-gnews,UAE condemns hostile Iranian attack targeting Qatar LNG tanker - Khaleej Times
 2026-12-24T12:30Z,mediator,chokepoint-gnews,Tanker hit off Oman as Iran claims Strait of Hormuz mine strikes - DNE Africa
 2026-12-24T12:45Z,mediator,maritime-gnews,"‘Deadly Attack’ Off Oman Coast? Oil Tanker Hit, Multiple Casualties Amid Iran Tensions - The Times of India"
+2026-12-24T13:09Z,mediator,maritime-gnews,Arab League Condemns Iranian Attack on Qatari Gas Tanker in the Arabian Gulf - شبكة يافا الإخبارية
+2026-12-24T14:29Z,mediator,chokepoint-gnews,Brent Falls to $90.42 and WTI Slips to $81.09 as U.S. Pauses Iran Strikes Despite Oman Tanker Attacks - TipRanks
+2026-12-24T15:07Z,mediator,chokepoint-gnews,"Tankers Hit Off Oman, Saudis Intercept Houthi Missile - Times of Islamabad"
+2026-12-24T17:25Z,force_posture,maritime-gnews,"Iran's Rezaei vows to break economic blockade, says any attack will meet response with no geographic limits - وكالة فيديو الإخبارية"
+2026-12-24T18:08Z,mediator,chokepoint-gnews,Tanker reports attack off Oman during Strait of Hormuz transit: UK maritime agency - US Muslims
+2026-12-24T18:14Z,mediator,chokepoint-gnews,Tanker reports attack off Oman during Strait of Hormuz transit: UK maritime agency - Anadolu Ajansı
+2026-12-24T18:20Z,mediator,maritime-gnews,Tanker reports attack off Oman during Strait of Hormuz transit - Operativ Məlumat Mərkəzi
+2026-12-24T19:41Z,force_posture,maritime-gnews,"Qatar blames Iran for strike on LNG carrier Al Shamal, third Qatari gas ship hit this month - Social News XYZ"
+2026-12-24T19:41Z,mediator,maritime-gnews,"Qatar blames Iran for strike on LNG carrier Al Shamal, third Qatari gas ship hit this month - Social News XYZ"
+2026-12-24T21:41Z,force_posture,maritime-gnews,"Israel plans to aid US blockade of Iran, PM says after Mossad visit – report - Iran International"
+2026-12-25T00:17Z,mediator,maritime-gnews,Iraq puts tanker attack losses at $700 million ahead of Iran talks - Iran International
+2026-12-25T02:03Z,mediator,chokepoint-gnews,Tanker Reports Attack Off Oman While Transiting Strait of Hormuz – UK Maritime Agency - thechronicle.com.ph
+2026-12-25T04:15Z,mediator,chokepoint-gnews,Hormuz tanker reports attack off Oman in third alert of the day - DNE Africa
+2026-12-25T06:36Z,mediator,chokepoint-gnews,"Iran-US War Live News: Two Indian Sailors Missing After Projectile Strikes Oil Tanker Off Oman, Gulf Of Oman Attack Raises Fresh Fears Over Shipping Security Near Strait Of Hormuz - The Sunday Guardian"
+2026-12-25T13:03Z,force_posture,maritime-gnews,Iraqis call for protest at Iran's embassy in Baghdad over oil tanker attacks - Iran International
